@@ -613,6 +613,15 @@ msgid "Font awesome icon e.g. fa-tasks"
 msgstr ""
 
 #. module: ssi_outsource_work
+#: model:ir.model.fields,help:ssi_outsource_work.field_outsource_work__note
+#: model:ir.model.fields,help:ssi_outsource_work.field_outsource_work_outstanding__note
+#: model:ir.model.fields,help:ssi_outsource_work.field_outsource_work_outstanding_batch__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_outsource_work
 #: model:ir.model.fields,field_description:ssi_outsource_work.field_ir_model__id
 #: model:ir.model.fields,field_description:ssi_outsource_work.field_mixin_outsource_work_object__id
 #: model:ir.model.fields,field_description:ssi_outsource_work.field_outsource_work__id
@@ -1094,6 +1103,18 @@ msgid "Partner"
 msgstr ""
 
 #. module: ssi_outsource_work
+#: model:ir.model.fields,help:ssi_outsource_work.field_outsource_work__company_partner_id
+#: model:ir.model.fields,help:ssi_outsource_work.field_outsource_work_outstanding__company_partner_id
+#: model:ir.model.fields,help:ssi_outsource_work.field_outsource_work_outstanding_batch__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+
+#. module: ssi_outsource_work
 #: model:ir.model.fields,field_description:ssi_outsource_work.field_outsource_work_outstanding__payable_account_id
 #: model:ir.model.fields,field_description:ssi_outsource_work.field_outsource_work_outstanding_type__payable_account_id
 msgid "Payable Account"
@@ -1538,6 +1559,18 @@ msgstr ""
 #: model:ir.actions.act_window,name:ssi_outsource_work.outsource_work_type_action
 #: model:ir.ui.menu,name:ssi_outsource_work.outsource_work_type_menu
 msgid "Work Types"
+msgstr ""
+
+#. module: ssi_outsource_work
+#: model:ir.model.fields,help:ssi_outsource_work.field_outsource_work__state
+#: model:ir.model.fields,help:ssi_outsource_work.field_outsource_work_outstanding__state
+#: model:ir.model.fields,help:ssi_outsource_work.field_outsource_work_outstanding_batch__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
 
 #. module: ssi_outsource_work
